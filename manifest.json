@@ -1,0 +1,52 @@
+{
+  "name": "شركة المستقبل",
+  "short_name": "طلبات المستقبل",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007bff",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "splash_screens": [
+    {
+      "src": "icons/splash-640x1136.png",
+      "sizes": "640x1136"
+    },
+    {
+      "src": "icons/splash-750x1334.png",
+      "sizes": "750x1334"
+    },
+    {
+      "src": "icons/splash-1125x2436.png",
+      "sizes": "1125x2436"
+    },
+    {
+      "src": "icons/splash-1242x2688.png",
+      "sizes": "1242x2688"
+    },
+    {
+      "src": "icons/splash-1536x2048.png",
+      "sizes": "1536x2048"
+    },
+    {
+      "src": "icons/splash-1668x2224.png",
+      "sizes": "1668x2224"
+    },
+    {
+      "src": "icons/splash-2048x2732.png",
+      "sizes": "2048x2732"
+    }
+  ]
+}
